@@ -1,0 +1,220 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.8 Chrome/140.0.7339.240 Electron/38.4.0 Safari/537.36" version="28.2.8">
+  <diagram id="future2png" name="Future 2.0 - C4 Container (PNG-like)">
+    <mxGraphModel dx="4333" dy="1833" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2600" pageHeight="650" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="g_access" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#B3B3B3;dashed=0;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="-310" y="170" width="830" height="410" as="geometry" />
+        </mxCell>
+        <mxCell id="g_platform" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#B3B3B3;dashed=0;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="550" y="170" width="1090" height="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="g_ops" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#B3B3B3;dashed=0;fontSize=14;fontStyle=1;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="1780" y="-320" width="790" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="g_domains" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#B3B3B3;dashed=0;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="1780" y="280" width="800" height="540" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_business" value="Бизнес-пользователь домена" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="-30" y="60" width="240" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_ds" value="Аналитик / DS" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="100" y="760" width="160" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="j46nZR-zl9in-8T9aGgG-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="actor_operator" target="pb" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_operator" value="Оператор клиники" style="ellipse;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="2340" y="-420" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="portal" value="Портал витрины данных (Self-service)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;" parent="1" vertex="1">
+          <mxGeometry x="-15" y="200" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="catalog" value="Data Catalog + Lineage" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="-240" y="360" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="iam" value="IAM/ABAC + KMS + Audit (политики доступа)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="10" y="360" width="210" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="bi_tool" value="BI-инструмент домена (Power BI/аналог)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="270" y="360" width="190" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="j46nZR-zl9in-8T9aGgG-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="orchestrator" target="dq" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="orchestrator" value="Orchestrator (Airflow/аналог)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="1155" y="230" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ingestion" value="Ingestion Layer (CDC/Batch/Streaming)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="1020" y="395" width="440" height="345" as="geometry" />
+        </mxCell>
+        <mxCell id="eventbus" value="Event Bus / Streaming (Kafka/PubSub)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="600" y="537.5" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="metastore" value="Catalog/Metastore + versioning" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="570" y="1000" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="compute" value="Compute / SQL Engine (Trino/Dremio/Spark)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="840" y="1000" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" value="S3 Object Storage Raw/Bronze" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="1140" y="1000" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="j46nZR-zl9in-8T9aGgG-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="dq" target="iceberg" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dq" value="Data Quality &amp; Observability (SLA, тесты, мониторинг)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="770" y="730" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="iceberg" value="Lakehouse Tables Iceberg (Silver/Gold)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="990" y="1200" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fin_svc" value="Финтех-сервисы Golang/Java" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="1870" y="-240" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ai_svc" value="ИИ-сервисы Python" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="2150" y="-240" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="pb" value="PowerBuilder (интерфейс)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="2350" y="-240" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="camel" value="Интеграционная шина Apache Camel (временно)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="1930" y="-40" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dwh" value="DWH SQL Server 2008 (легаси)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="2345" y="-110" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dom_new" value="Новые домены (фарма/оборудование)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="1810" y="300" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dom_hq" value="Головной офис (финансы/персонал/инвентарь)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="1810" y="395" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dom_fin" value="Финтех домен (банк)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="1810" y="597.5" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dom_med" value="Медицинский домен (клиники)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="1810" y="700" width="215" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="Ограничение: медкарты/истории болезни/ результаты исследований не публикуются в витрину данных (Gold). Доступ — по отдельным контурам для операций/ИИ." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#B3B3B3;fontColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="1787.5" y="910" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="e_actor_portal" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="actor_business" target="portal" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_portal_catalog" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="portal" target="catalog" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_portal_iam" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="portal" target="iam" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_portal_bi" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="portal" target="bi_tool" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_bi_compute" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="bi_tool" target="compute" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ds_compute" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="actor_ds" target="compute" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_catalog_meta" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="catalog" target="metastore" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_iam_compute" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="iam" target="compute" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_compute_iceberg" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="compute" target="iceberg" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_meta_iceberg" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="metastore" target="iceberg" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s3_iceberg" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="s3" target="iceberg" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dq_iceberg" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="dq" target="iceberg" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_orch_ingest" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="orchestrator" target="ingestion" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_bus_ingest" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="eventbus" target="ingestion" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ingest_s3" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="ingestion" target="s3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fin_camel" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="fin_svc" target="camel" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ai_camel" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="ai_svc" target="camel" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_pb_dwh" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="pb" target="dwh" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_camel_ingest" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="camel" target="ingestion" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dwh_ingest" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="dwh" target="ingestion" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dom_1" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="dom_new" target="ingestion" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dom_2" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="dom_hq" target="ingestion" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dom_3" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="dom_ai" target="ingestion" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dom_4" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="dom_ai" target="ingestion" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dom_5" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="dom_med" target="ingestion" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_med_note" style="endArrow=block;dashed=1;html=1;strokeColor=#666666;" parent="1" source="dom_med" target="note" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="j46nZR-zl9in-8T9aGgG-1" value="&lt;span style=&quot;font-size: 14px; font-weight: 700;&quot;&gt;Домены (Data Mesh)&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="2090" y="310" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j46nZR-zl9in-8T9aGgG-2" value="&lt;span style=&quot;font-size: 14px; font-weight: 700;&quot;&gt;Доступ и самообслуживание&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-290" y="185" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j46nZR-zl9in-8T9aGgG-4" value="&lt;span style=&quot;font-size: 14px; font-weight: 700;&quot;&gt;Облачная Data Platform (Lakehouse)&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="570" y="185" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="j46nZR-zl9in-8T9aGgG-5" value="&lt;span style=&quot;font-size: 14px; font-weight: 700;&quot;&gt;Операционные системы (частично легаси)&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="1800" y="-300" width="350" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dom_ai" value="ИИ домен (ML сервисы)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E5BD7;strokeColor=#1E5BD7;fontColor=#FFFFFF;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="1810" y="500" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="j46nZR-zl9in-8T9aGgG-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.021;entryY=0.678;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="dom_fin" target="ingestion" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="j46nZR-zl9in-8T9aGgG-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.455;entryY=0.111;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="dq" target="compute" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="j46nZR-zl9in-8T9aGgG-18" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" target="metastore" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="880" y="790" as="sourcePoint" />
+            <mxPoint x="730" y="940" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="j46nZR-zl9in-8T9aGgG-19" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="compute" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="770" y="1029.52" as="sourcePoint" />
+            <mxPoint x="830" y="1029.52" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V6SD2HC8bvbG5xiuoysR-1" value="Диаграмма отражает контейнерный уровень архитектуры (C4 Container). Доменные системы публикуют данные через стандартизированный ingestion-слой в облачную Data Platform. Аналитическая обработка выполняется масштабируемым compute-слоем поверх Lakehouse-хранилища. Портал витрины данных предоставляет self-service доступ к аналитике с учётом политик безопасности и разграничения доступа." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="10" y="-180" width="1200" height="120" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

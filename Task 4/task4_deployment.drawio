@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-01-01T00:00:00.000Z" agent="ChatGPT" version="20.8.16">
+  <diagram id="deployment-task4" name="Task4 Deployment">
+    <mxGraphModel dx="1400" dy="800" grid="1" gridSize="10" guides="1" tooltips="1"
+      connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="terraform" value="Terraform Project (Task4)&#xa;main.tf / variables.tf / outputs.tf / tfvars"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;"
+          vertex="1" parent="1">
+          <mxGeometry x="400" y="60" width="420" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="manual" value="Manual Steps&#xa;- Cloud / Folder / IAM&#xa;- Token / SA key&#xa;- SSH key"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;"
+          vertex="1" parent="1">
+          <mxGeometry x="60" y="60" width="280" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="vpc" value="VPC Network"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;"
+          vertex="1" parent="1">
+          <mxGeometry x="350" y="240" width="180" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="subnet" value="Subnet"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;"
+          vertex="1" parent="1">
+          <mxGeometry x="560" y="240" width="180" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="sg" value="Security Group&#xa;SSH / HTTP / HTTPS"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;"
+          vertex="1" parent="1">
+          <mxGeometry x="350" y="350" width="180" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="ip" value="Static Public IP"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;"
+          vertex="1" parent="1">
+          <mxGeometry x="560" y="350" width="180" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="vm" value="VM Instance&#xa;+ metadata (ssh-keys)"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;"
+          vertex="1" parent="1">
+          <mxGeometry x="800" y="260" width="220" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="disk" value="Data Disk&#xa;+ attach"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;"
+          vertex="1" parent="1">
+          <mxGeometry x="800" y="380" width="220" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e1" style="endArrow=block;" edge="1" parent="1" source="terraform" target="vpc">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e2" style="endArrow=block;" edge="1" parent="1" source="vpc" target="subnet">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e3" style="endArrow=block;" edge="1" parent="1" source="subnet" target="vm">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e4" style="endArrow=block;" edge="1" parent="1" source="sg" target="vm">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e5" style="endArrow=block;" edge="1" parent="1" source="ip" target="vm">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e6" style="endArrow=block;" edge="1" parent="1" source="disk" target="vm">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
