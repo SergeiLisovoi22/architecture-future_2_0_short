@@ -1,0 +1,178 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.8 Chrome/140.0.7339.240 Electron/38.4.0 Safari/537.36" version="28.2.8">
+  <diagram id="dfd2" name="DFD - Domains and Flows">
+    <mxGraphModel dx="3822" dy="2380" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="DFD / Domain Flows — «Будущее 2.0» (целевое состояние, 1 год)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#b3b3b3;fontSize=11;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="40" y="-250" width="1720" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="platform" value="Общая Data Platform (Lakehouse) S3 + Iceberg + SQL/Compute + Catalog + DQ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="660" y="-120" width="520" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="eventbus" value="Event Bus / Streaming (Kafka/PubSub)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="810" y="220" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ingest" value="Ingestion / CDC (Batch + Streaming)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="400" y="190" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="catalog" value="Data Catalog + IAM/ABAC (доступы, аудит, lineage)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="1000" y="220" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="clinical" value="Домен «Клиники» (EHR/приёмы/услуги) *медкарты, исследования*" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="-540" y="300" width="220" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="patient" value="Домен «Клиенты» (профиль/идентификация/контакты)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="-540" y="450" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="consent" value="Домен «Согласия и доступ» (consent, роли, 152-ФЗ) (политики домена)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="-540" y="550" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="fin_core" value="Домен «Финансы/Биллинг» (счета, начисления, тарифы, скидки)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="-300" y="350" width="240" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="fin_pay" value="Домен «Платежи/Банк» (эквайринг, переводы, кошелёк)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="-300" y="480" width="240" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ai_domain" value="Домен «ИИ/Диагностика» (ML пайплайны, inference) *работает с медданными в отдельном контуре*" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="560" y="840" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ops_hq" value="Домен «Корпоративные функции» (HR, фин. отчётность, инвентарь)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="560" y="990" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="device" value="Домен «Устройства/IoT» (телеметрия, статусы, обслуживание)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="840" y="990" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="pharma" value="Домен «Фарма-партнёры» (справочники, заказы, поставки)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="1350" y="500" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="electronics" value="Домен «Производитель оборудования» (интеграция, сервис, прошивки)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="1350" y="620" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="legacy_dwh" value="Legacy DWH (SQL Server 2008) (часть логики, переходный период)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="-540" y="700" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="portal" value="Портал витрины данных (Self-service отчёты) *без медкарт/исследований*" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="1520" y="160" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="bi" value="BI инструменты доменов (Power BI/аналог)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="1800" y="160" width="240" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="note_med" value="Ограничение: медкарты/истории болезни/результаты исследований не публикуются в витрину (Gold)." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#b3b3b3;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1390" y="370" width="520" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="События услуг/визитов (Visit, ServiceRendered)" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="clinical" target="eventbus" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="События профиля клиента (CustomerUpdated)" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="patient" target="eventbus" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="Политики/согласия (атрибуты доступа)" style="endArrow=block;html=1;strokeColor=#666666;dashed=1;" parent="1" source="consent" target="catalog" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="Подписка на события клиник для начислений/скидок" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="eventbus" target="fin_core" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0yxXh5f8c4pTXs4pK62L-4" value="PrescriptionCreated / OrderRequest" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="e4">
+          <mxGeometry x="-0.8488" y="-8" relative="1" as="geometry">
+            <mxPoint x="-134" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="Потоки для ML/inference (в мед.контуре)" style="endArrow=block;html=1;strokeColor=#000000;startArrow=block;startFill=1;" parent="1" source="eventbus" target="ai_domain" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0yxXh5f8c4pTXs4pK62L-2" value="AI insights (enriched events)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="e5">
+          <mxGeometry x="-0.9101" relative="1" as="geometry">
+            <mxPoint x="-42" y="45" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0yxXh5f8c4pTXs4pK62L-3" value="Clinical events / telemetry" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="e5">
+          <mxGeometry x="0.8867" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" value="Телеметрия/алерты (DeviceTelemetry)" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="device" target="eventbus" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="События назначения/потребности (для заказов)" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="eventbus" target="pharma" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="Счета к оплате (Invoice)" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="fin_core" target="fin_pay" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="Статусы оплат (PaymentStatus)" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="fin_pay" target="fin_core" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="Данные для скоринга (история платежей/счета)" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="fin_core" target="fin_credit" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="Решения по кредиту/лимитам" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="fin_credit" target="fin_core" edge="1">
+          <mxGeometry x="-0.004" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" value="Статусы поставок/заказов" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="pharma" target="eventbus" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="События сервиса/прошивок" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="electronics" target="eventbus" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" value="Стриминг/коннекторы" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="eventbus" target="ingest" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="Raw/Bronze -&gt; Silver/Gold (Iceberg)" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="ingest" target="platform" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" value="Метаданные/доступы (lineage, policies)" style="endArrow=block;html=1;strokeColor=#666666;dashed=1;" parent="1" source="catalog" target="platform" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" value="CDC/выгрузки (переходный период)" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="fin_credit" target="ingest" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" value="Curated datasets / витрины (Gold)" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="platform" target="portal" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" value="SQL/semantic слой для отчётов" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="platform" target="bi" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" value="Поиск датасетов, права доступа" style="endArrow=block;html=1;strokeColor=#666666;dashed=1;" parent="1" source="portal" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1550" y="227.22222222222217" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e21" value="Lineage/owner/quality" style="endArrow=block;html=1;strokeColor=#666666;dashed=1;" parent="1" source="bi" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1550" y="242.37373737373719" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e22" value="Batch/CDC" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="ops_hq" target="ingest" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" value="Пакетные слепки, справочники" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="device" target="ingest" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" value="PaymentStatus events (для клиник)" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="fin_pay" target="eventbus" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e25" value="CreditDecision events (для клиник)" style="endArrow=block;html=1;strokeColor=#000000;" parent="1" source="fin_credit" target="eventbus" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" value="" style="endArrow=block;html=1;strokeColor=#999999;dashed=1;" parent="1" source="clinical" target="note_med" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e27" value="" style="endArrow=block;html=1;strokeColor=#999999;dashed=1;" parent="1" source="portal" target="note_med" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0yxXh5f8c4pTXs4pK62L-1" value="" style="endArrow=block;html=1;strokeColor=#000000;" edge="1" parent="1" source="legacy_dwh" target="fin_credit">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-326" y="700" as="sourcePoint" />
+            <mxPoint x="646" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fin_credit" value="Домен «Кредиты/скоринг» (рассрочка, кредитные продукты)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="-300" y="700" width="240" height="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
